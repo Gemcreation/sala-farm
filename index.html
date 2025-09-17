@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh farm eggs delivered to your doorstep. Organic poultry, fast delivery, and vet-approved quality." />
+  <title>Sala's Poultry — Fresh Farm Eggs</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f423.svg">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="logo">🐣</span>
+      <span class="brand-name">Sala's Poultry</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html" class="btn small">Contact</a>
+      <a href="products.html#cart" class="pro-cart cart-link" aria-label="Cart">
+        🧺 <span id="cartCount" class="badge">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="overlay">
+      
+    </div>
+    <img class="hero-bg" src="assets/images/hens-hero-bg.jpg" alt="Farm chickens" />
+    <div class="container hero-content">
+      <p class="eyebrow">Vet Approved - NAFDAC Certified</p>
+      <h1>Fresh <span class="accent">Farm Eggs</span> <br> Delivered to<br> your Doorstep</h1>
+      <p>Get affordable, organic poultry products from our trusted farm<br> in Lagos. Clean, humane and quality guaranteed.</p>
+      <div class="hero-ctas">
+        <a href="products.html" class="btn primary">Order Now</a>
+        <a href="about.html" class="btn primary">Learn More</a>
+      </div>
+      <div class="faces">
+        <img src="assets/images/happy1.jpg" alt="customer" />
+        <img src="assets/images/happy2.jpg" alt="customer" />
+        <img src="assets/images/happy3.jpg" alt="customer" />
+        <span>Join 2,000+ happy customers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features container">
+    <article class="feature">
+      <div class="icon">🥚</div>
+      <h3>Product Range</h3>
+      <p>Organic eggs, whole chicken, and chicken cuts — all fresh and affordable.</p>
+    </article>
+    <article class="feature">
+      <div class="icon">🚚</div>
+      <h3>Free Delivery</h3>
+      <p>Free delivery within Lagos on orders above ₦10,000. Same‑day options available.</p>
+    </article>
+    <article class="feature">
+      <div class="icon">🤝</div>
+      <h3>Customer Satisfaction</h3>
+      <p>Top‑rated quality and service. If you're not happy, we'll make it right.</p>
+    </article>
+    <article class="feature">
+      <div class="icon">✅</div>
+      <h3>Farm Quality</h3>
+      <p>Humane practices, organic feed, clean water — the way poultry should be.</p>
+    </article>
+  </section>
+
+  <!-- About teaser -->
+  <section class="about-teaser container">
+    <div class="about-media">
+      <img src="assets/images/happy-chick.jpg" alt="Happy chicken" />
+    </div>
+    <div class="about-copy">
+      <h2>More Than Just a Poultry</h2>
+      <p>We’re a family‑run farm committed to hygiene, humane care and affordable nutrition.<br> Our livestocks are raised in a clean, stress‑free environment with organic feed.</p>
+      <a class="btn primary" href="about.html">See More</a>
+    </div>
+  </section>
+
+  <!-- Products preview -->
+  <section class="container">
+    <header class="section-head">
+      <h2>Our Premium Products</h2>
+      <p>Discover our range of high‑quality poultry products, raised with care and delivered fresh.</p>
+    </header>
+    <div id="homeProducts" class="product-grid">
+      
+    </div>
+    <div class="center mt-16">
+      <a class="btn" href="products.html">Browse All Products</a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <header class="section-head center">
+        <h2>What Our Customers Say</h2>
+        <p>Real feedback from satisfied customers.</p>
+      </header>
+      <div class="carousel" id="carousel">
+        <!-- slides injected by JS -->
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-prev" aria-label="Previous">‹</button>
+        <button class="carousel-next" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>🐣 Sala's Poultry</h3>
+      <p>Organic eggs & poultry products from our trusted farm in Lagos. Clean, humane, and vet‑approved.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📞 (234) 800-123-4567<br>✉️ salapoultry13@gmail.com<br>📍 Ikorodu, Lagos</p>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <form id="newsForm" class="newsletter">
+        <input type="email" placeholder="salapoultry13@gmail.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <p class="copyright">© <span id="year"></span> Sala's Poultry. All rights reserved.</p>
+</footer>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

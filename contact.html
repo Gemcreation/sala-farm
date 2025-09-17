@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh farm eggs delivered to your doorstep. Organic poultry, fast delivery, and vet-approved quality." />
+  <title>Sala's Poultry — Fresh Farm Eggs</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f423.svg">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="logo">🐣</span>
+      <span class="brand-name">Sala's Poultry</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html" class="btn small">Contact</a>
+      <a href="products.html#cart" class="cart-link" aria-label="Cart">
+        🧺 <span id="cartCount" class="badge">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="container page">
+  <header class="page-hero">
+    <h1>Contact Us</h1>
+    <p>Questions, orders or partnership opportunities? We’d love to hear from you.</p>
+  </header>
+
+  <section class="grid two">
+    <form id="contactForm" class="card form">
+      <label for="name">Full Name</label>
+      <input name="name" id="name" required placeholder="Your name">
+      <label for="email">Email Address</label>
+      <input type="email" name="email" id="email" required placeholder="salapoultry13@example.com">
+      <label for="tel">Phone Number</label>
+      <input type="tel" id="tel" name="phone" placeholder="+234 ...">
+      <label for="message">Message</label>
+      <textarea name="message" id="message" rows="6" required placeholder="What is your order?"></textarea>
+      <button class="btn primary formbtn" type="submit">Send Message</button>
+    </form>
+    <aside class="card contact-card">
+      <h3>Farm Address</h3>
+      <address>
+        No 05, Ikorodu, Lagos state, Nigeria.
+      </address>
+      <p>Open: Mon–Sat, 7:00am–10:00pm</p>
+      <h3>Call / WhatsApp</h3>
+      <p>(234) 800-123-4567</p>
+      <h3>Email</h3>
+      <p>salapoultry13@gmail.com</p>
+      <!--img class="rounded" src="assets/images/customer sup.jpg" width="2000px" height="200px" alt="Customer support" /-->
+    </aside>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>🐣 Sala's Poultry</h3>
+      <p>Organic eggs & poultry products from our trusted farm in Lagos. Clean, humane, and vet‑approved.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📞 (234) 800-123-4567<br>✉️ salapoultry13@gmail.com<br>📍 Ikorodu, Lagos</p>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <form id="newsForm" class="newsletter">
+        <input type="email" placeholder="salapoultry13@gmail.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <p class="copyright">© <span id="year"></span> Sala's Poultry. All rights reserved.</p>
+</footer>
+<script src="assets/js/app.js"
+></script>
+
+</body>
+</html>
