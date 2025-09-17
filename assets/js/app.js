@@ -86,14 +86,13 @@ document.addEventListener('click', e=>{
   if (found) found.qty += 1; else cart.push(
     {
       id:item.id, name:item.name, price:item.price, qty:1
-    }
-    );
+    });
   writeCart(cart);
   updateCartCount();
   alert(`${item.name} added to cart.`);
 });
 
-/* Render cart (products.html) */
+/* Render cart (products.html) trying to solve with AI but stuck */
 const cartItems = document.getElementById('cartItems');
 const cartTotal = document.getElementById('cartTotal');
 function refreshCart(){
@@ -139,7 +138,8 @@ document.getElementById('checkoutBtn')?.addEventListener('click', ()=>{
   if (!cart.length) return alert('Your cart is empty.');
   alert('Thank you! Your order has been placed. We will contact you shortly.');
   writeCart([]); updateCartCount(); refreshCart();
-});
+}); /*The last part of the AI code */
+
 
 /* Testimonials carousel (home) */
 const carousel = document.getElementById('carousel');
@@ -150,7 +150,9 @@ if (carousel){
     { name:'Bisi Ade', role:'Home Customer', text:'Great prices and very reliable service.', stars:4 },
     { name:'Kunle A.', role:'Caterer', text:'Consistent quality — highly recommend.', stars:5 },
   ];
-  function starStr(n){ return '★'.repeat(n) + '☆'.repeat(5-n); }
+  function starStr(n){ 
+    return '★'.repeat(n) + '☆'.repeat(5-n); 
+  }
   carousel.innerHTML = testimonials.slice(0,3).map(t=>`
     <article class="testimonial">
       <div class="stars">${starStr(t.stars)}</div>
